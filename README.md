@@ -24,5 +24,5 @@ forge test
 
 - Native coin only; EOA signers only.
 - The daily cap follows UTC days (reset 07:00 WIB), so up to twice the cap can be spent around the reset.
-- The owner is immutable; there is no ownership transfer or recovery path yet.
+- The owner is immutable: no ownership transfer or lost-owner-key recovery yet. The owner can withdraw funds, even while paused.
 - Built with AI assistance. Based on the policy model of LumenGuard.
